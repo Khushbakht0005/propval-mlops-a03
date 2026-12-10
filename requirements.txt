@@ -1,0 +1,23 @@
+# PropVal Analytics — local development dependencies (all versions pinned).
+# Covers the starter ML scripts, FastAPI backend, Streamlit frontend,
+# automated test client, and boto3 calls used in Milestone 3.
+#
+# Airflow's own image installs airflow/requirements.txt (ML packages only),
+# and the FastAPI Docker image installs requirements-api.txt.
+
+# --- ML core (same pins as the Airflow image and API image) ---
+numpy==2.1.3
+pandas==2.2.3
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# --- Milestone 2: serving + frontend + client ---
+fastapi==0.166.0
+uvicorn==0.56.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+streamlit==1.68.0
+httpx==0.29.0
+
+# --- Milestone 3: AWS SDK ---
+boto3==1.44.22

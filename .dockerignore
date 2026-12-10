@@ -1,0 +1,32 @@
+# Build context for the FastAPI image: keep it to app/ + champion artifacts.
+.git
+.gitignore
+.venv
+venv
+**/__pycache__
+**/*.pyc
+.env
+*.pem
+.astro
+airflow
+dags
+include
+plugins
+tests
+frontend
+client
+aws
+docs
+data
+logs
+*.md
+docker-compose.override.yml
+airflow_settings.yaml
+packages.txt
+
+# artifacts: ship only the active champion (+ optional batch_stats.json)
+artifacts/archive
+artifacts/candidates
+artifacts/staging
+artifacts/predictions
+artifacts/prediction_log.jsonl

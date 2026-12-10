@@ -1,0 +1,9 @@
+# ML packages installed into the Astro Runtime image (pinned).
+# Astro Runtime 3.4 runs Python 3.14, so numpy/pandas are pinned to the first
+# releases that ship prebuilt Python 3.14 wheels (older pins compile from source).
+# scikit-learn matches the root requirements.txt exactly, so models pickled in
+# Airflow load in FastAPI and vice versa.
+numpy==2.3.4
+pandas==2.3.3
+scikit-learn==1.9.1
+joblib==1.6.0

@@ -1,0 +1,55 @@
+.git
+.env
+.DS_Store
+airflow_settings.yaml
+__pycache__/
+astro
+.venv
+.astro/standalone/
+.astro/worktrees/
+airflow-webserver.pid
+webserver_config.py
+airflow.cfg
+airflow.db
+.astro/*.local.yml
+.astro/*.local.yaml
+
+**/.astro/dbt_metadata.json
+**/.astro/*manifest*.slim.json
+
+# ---------------- PropVal project ----------------
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+
+# raw datasets (regenerate with include/ml/load_data.py)
+data/*
+!data/.gitkeep
+
+# model binaries and run outputs (regenerate with the starter scripts / DAGs)
+artifacts/*
+!artifacts/.gitkeep
+*.joblib
+*.tar.gz
+logs/
+
+# local AWS outputs
+aws/*.zip
+aws/.deploy_state.json
+
+# report drafts / screenshots kept out of the repo
+docs/screenshots/
+*.pdf
+
+# starter kit archive
+mlops_a03_starter.zip
