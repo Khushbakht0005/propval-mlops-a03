@@ -1,0 +1,5 @@
+# Only for aws/sagemaker_deploy.py (run inside a SageMaker notebook / Studio, Python 3.10–3.12).
+# Pinned to the 2.x SDK, which provides the classic SKLearn estimator API.
+sagemaker==2.257.9
+boto3==1.44.22
+pandas==2.2.3
