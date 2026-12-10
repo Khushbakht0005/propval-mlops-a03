@@ -1,0 +1,14 @@
+# Astro CLI picks this file up automatically on `astro dev start`.
+# Astro already mounts dags/, include/ and plugins/; these extra bind mounts
+# let the Airflow tasks read data/ and write artifacts/ on the host, so the
+# FastAPI service (running on the host or in Docker) sees promoted models and
+# batch_stats.json immediately.
+services:
+  scheduler:
+    volumes:
+      - ./data:/usr/local/airflow/data
+      - ./artifacts:/usr/local/airflow/artifacts
+  dag-processor:
+    volumes:
+      - ./data:/usr/local/airflow/data
+      - ./artifacts:/usr/local/airflow/artifacts
